@@ -1,0 +1,26 @@
+# Runtime & personal data — never commit these
+cache/
+backups/
+debug/
+file-history/
+history.jsonl
+ide/
+mcp-needs-auth-cache.json
+paste-cache/
+plugins/
+projects/
+session-env/
+sessions/
+shell-snapshots/
+stats-cache.json
+statsig/
+tasks/
+telemetry/
+todos/
+
+# Don't commit the real settings.json (has machine-specific paths)
+settings.json
+
+# OS
+.DS_Store
+Thumbs.db

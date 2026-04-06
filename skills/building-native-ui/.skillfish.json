@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "building-native-ui",
+  "owner": "expo",
+  "repo": "skills",
+  "path": "plugins/expo/skills/building-native-ui",
+  "branch": "main",
+  "sha": "0078663cbdc42e388d2eb9c291dda1a0774eee29",
+  "source": "manual"
+}
